@@ -1,0 +1,9 @@
+@LeaderboardService.Api_HostAddress = http://localhost:5002
+
+GET {{LeaderboardService.Api_HostAddress}}/
+Accept: application/json
+
+###
+
+GET {{LeaderboardService.Api_HostAddress}}/health
+Accept: application/json

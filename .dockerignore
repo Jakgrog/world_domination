@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+.git/
+.dotnet/
+README.md
+docs/
+scripts/
